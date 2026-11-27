@@ -1,0 +1,5 @@
+wifimon.db
+wifimon.db-journal
+oui.txt
+oui.tmp
+__pycache__/
