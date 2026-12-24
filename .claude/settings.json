@@ -1,0 +1,48 @@
+{
+  "extraKnownMarketplaces": {
+    "grc-skills": {
+      "source": {
+        "source": "github",
+        "repo": "Sushegaad/Claude-Skills-Governance-Risk-and-Compliance"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "ccpa@grc-skills": true,
+    "cis-controls@grc-skills": true,
+    "cmmc@grc-skills": true,
+    "csrd@grc-skills": true,
+    "cyber-essentials@grc-skills": true,
+    "dora@grc-skills": true,
+    "dpdpa@grc-skills": true,
+    "ear@grc-skills": true,
+    "eu-ai-act@grc-skills": true,
+    "eu-cra@grc-skills": true,
+    "fedramp@grc-skills": true,
+    "gdpr-compliance@grc-skills": true,
+    "hipaa-compliance@grc-skills": true,
+    "ism@grc-skills": true,
+    "iso27001@grc-skills": true,
+    "iso27701@grc-skills": true,
+    "iso42001@grc-skills": true,
+    "itar@grc-skills": true,
+    "lgpd@grc-skills": true,
+    "nis2@grc-skills": true,
+    "nist-800-53@grc-skills": true,
+    "nist-ai-rmf@grc-skills": true,
+    "nist-csf@grc-skills": true,
+    "nzism@grc-skills": true,
+    "pci-compliance@grc-skills": true,
+    "saudi-arabia-grc@grc-skills": true,
+    "section-508@grc-skills": true,
+    "soc2@grc-skills": true,
+    "sox-itgc@grc-skills": true,
+    "swift-csp@grc-skills": true,
+    "tisax@grc-skills": true,
+    "tprm@grc-skills": true,
+    "tsa-compliance@grc-skills": true,
+    "uae-grc@grc-skills": true,
+    "vn-pdpl@grc-skills": true,
+    "wcag@grc-skills": true
+  }
+}
